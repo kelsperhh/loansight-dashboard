@@ -4,7 +4,7 @@ Dashboard interaktif berbasis **Gradio** untuk menilai risiko gagal bayar peminj
 
 Proyek ini dibuat untuk UAS mata kuliah **Lab Teknologi Keuangan**, Departemen Manajemen, FEB Universitas Diponegoro (2026).
 
-**Penulis:** [Nama] ([NIM])
+**Penulis:** Akeyla Keneisha Deann / 120101223140035
 
 ## Demo
 
